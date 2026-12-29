@@ -441,7 +441,7 @@ class AsyncDistillerClient:
 
     async def _send_loop(self):
         """
-        The send loop task will run forever until the task is cancled. It will
+        The send loop task will run forever until the task is cancelled. It will
         get the message from the queue and send it back to the server.
         """
         try:
@@ -466,7 +466,7 @@ class AsyncDistillerClient:
 
     async def _receive_loop(self):
         """
-        The receive loop task will run forever until the task is cancled. It will
+        The receive loop task will run forever until the task is cancelled. It will
         get the message from the server and add it to the receive queue
         """
         try:
@@ -562,8 +562,8 @@ class AsyncDistillerClient:
 
     async def _ping_monitor(self):
         """
-        The ping monitor task will run forever until the task is cancled. It will
-        check if the client has recieved a heart beat from the server. If not,
+        The ping monitor task will run forever until the task is cancelled. It will
+        check if the client has received a heart beat from the server. If not,
         it will close the websocket connection and break.
         """
         assert self._last_ping_received, "last ping received cannot be None"

@@ -51,7 +51,7 @@ class DocumentProcessingClient:
 
     def create_project(self, doc_process_config: DocumentProcessingConfig):
         """
-        Initializes and sets up a document proccesing project based on the provided configuration.
+        Initializes and sets up a document processing project based on the provided configuration.
 
         Args:
             doc_process_config (DocumentProcessingConfig):  Configuration for the document processing
@@ -180,16 +180,16 @@ class DocumentProcessingClient:
         Perform a list of tasks specified by the user on a list of documents.
 
         Args:
-            doc_list (List(Doument)):
+            doc_list (List(Document)):
                 A list of Document to be processed
 
             task_list (List[str]):
-                A list of tasks that user want to perform.
+                A list of tasks that the user wants to perform.
                 Currently supported tasks are: "chunk", "embed", "upload"
                 To be supported: "de-id", "translate"
 
         Returns:
-            A dictionary indicating whether each task successfully done on all documents.
+            A dictionary indicating whether each task was successfully done on all documents.
             True: completed successfully on all documents.
             False: otherwise
 

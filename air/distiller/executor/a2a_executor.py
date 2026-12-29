@@ -76,7 +76,7 @@ class A2AExecutor(Executor):
             self._extended_agent_card_path = agent_card.private.extended_agent_card_path
             self._authentication_token = agent_card.private.authentication_token
 
-        # Retrieve repsonse preferences
+        # Retrieve response preferences
         response_prefs = a2a_agent_config.response_prefs
         self._response_tracing = response_prefs.tracing
         self._response_streaming = response_prefs.streaming
@@ -237,7 +237,7 @@ class A2AExecutor(Executor):
 
         """
         if self._client is None:
-            # Exlusive logic for initializing client: either agent card or rpc_url
+            # Exclusive logic for initializing client: either agent card or rpc_url
             # Prioritize agent card. If not present, try rpc_url
             if self._final_agent_card is None and self._rpc_url == "":
                 self._final_agent_card = await self.collect_agent_card()

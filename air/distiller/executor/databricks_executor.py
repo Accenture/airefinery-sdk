@@ -212,7 +212,7 @@ class DatabricksExecutor(Executor):
         try:
             # Post the user prompt as a message within the conversation session.
             response, sql_result_df = self.session_manager.send_message(prompt)
-            logger.info("Succesfully posted message to Databricks agent.")
+            logger.info("Successfully posted message to Databricks agent.")
         except Exception:
             logger.exception("Failed to post message for Databricks agent.")
             raise

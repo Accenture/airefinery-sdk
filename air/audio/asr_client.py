@@ -120,7 +120,7 @@ class AsyncASRClient:  # pylint: disable=too-few-public-methods
             stream: Whether streaming is enabled (currently unused).
             timeout: Request timeout in seconds
             extra_headers: Additional HTTP headers to include
-            extra_body: Additional parameters or overides of listed parameters
+            extra_body: Additional parameters or overrides of listed parameters
             **kwargs: Additional parameters to pass to the API (e.g., language)
 
         Returns:
@@ -280,7 +280,7 @@ class AsyncTranscriptionsWithStreamingResponse:  # pylint: disable=too-few-publi
             stream: Whether streaming is enabled (currently unused).
             timeout: Request timeout in seconds
             extra_headers: Additional HTTP headers to include
-            extra_body: Additional parameters or overides of listed parameters
+            extra_body: Additional parameters or overrides of listed parameters
             **kwargs: Additional parameters to pass to the API (e.g., language)
 
         Returns:
@@ -613,7 +613,7 @@ class TranscriptionsWithStreamingResponse:  # pylint: disable=too-few-public-met
             stream: Whether streaming is enabled (currently unused).
             timeout: Request timeout in seconds
             extra_headers: Additional HTTP headers to include
-            extra_body: Additional parameters or overides of listed parameters
+            extra_body: Additional parameters or overrides of listed parameters
             **kwargs: Additional parameters to pass to the API (e.g., language)
 
         Returns:
